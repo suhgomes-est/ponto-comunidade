@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponto — comunidade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="barra">
+<a class="logo" href="index.html"><b>p.</b> ponto</a>
+<input id="pesquisa" class="busca" placeholder="Pesquisar publicações">
+<div id="usuarioTopo" hidden>
+<img id="fotoUsuario">
+<span id="nomeUsuario"></span>
+<button id="btnSair">Sair</button>
+</div>
+</header>
+
+<div class="layout">
+<aside>
+<a class="ativo" href="index.html">⌂　Início</a>
+<a href="nova-publicacao.html">＋　Criar publicação</a>
+<p class="sobre">UM LUGAR PRA COMPARTILHAR<br><br>Fotos, ideias e conversas. Publique o que quiser e participe da comunidade.</p>
+</aside>
+
+<main id="inicio">
+<section id="telaLogin" class="login">
+<small>BEM-VINDO AO PONTO</small>
+<h1>Uma comunidade feita de pessoas.</h1>
+<p>Compartilhe fotos, conte histórias e converse com outras pessoas.</p>
+<button id="btnGoogle">G　Continuar com Google</button>
+<p id="mensagemLogin"></p>
+</section>
+
+<section id="conteudo" hidden>
+<div class="titulo-feed">
+<div>
+<h2>Explorar publicações</h2>
+<small>O que a comunidade está compartilhando.</small>
+</div>
+</div>
+
+<div id="feed"></div>
+<p id="vazio" class="vazio" hidden>Ainda não há publicações. Que tal começar?</p>
+</section>
+</main>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

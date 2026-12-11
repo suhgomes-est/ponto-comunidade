@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criar publicação — Ponto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="barra">
+<a class="logo" href="index.html"><b>p.</b> ponto</a>
+<div id="usuarioTopo" hidden>
+<img id="fotoUsuario">
+<span id="nomeUsuario"></span>
+<button id="btnSair">Sair</button>
+</div>
+</header>
+
+<div class="layout">
+<aside>
+<a href="index.html">⌂　Início</a>
+<a class="ativo" href="nova-publicacao.html">＋　Criar publicação</a>
+<p class="sobre">UM LUGAR PRA COMPARTILHAR<br><br>Fotos, ideias e conversas. Publique o que quiser e participe da comunidade.</p>
+</aside>
+
+<main>
+<section id="telaLogin" class="login">
+<small>BEM-VINDO AO PONTO</small>
+<h1>Entre para participar.</h1>
+<p>Faça login para compartilhar suas fotos e conversar com a comunidade.</p>
+<button id="btnGoogle">G　Continuar com Google</button>
+<p id="mensagemLogin"></p>
+</section>
+
+<section id="conteudo" hidden>
+<div class="titulo-feed">
+<div>
+<h2>Criar publicação</h2>
+<small>Compartilhe uma foto com a comunidade.</small>
+</div>
+</div>
+
+<section class="criar">
+<div class="identidade">
+<img id="fotoCriador">
+<div>
+<b>Compartilhe alguma coisa</b>
+<small>O que você gostaria de mostrar hoje?</small>
+</div>
+</div>
+
+<form id="formPost">
+<input id="titulo" placeholder="Dê um título à sua publicação" maxlength="140" required>
+<textarea id="legenda" placeholder="Escreva uma legenda..." maxlength="1500"></textarea>
+
+<div class="linha">
+<label class="anexar">＋ Adicionar foto
+<input id="imagem" type="file" accept="image/*" required>
+</label>
+<span id="nomeArquivo">Nenhuma foto selecionada</span>
+<button type="submit">Publicar</button>
+</div>
+
+<p id="mensagemPost"></p>
+</form>
+</section>
+</section>
+</main>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

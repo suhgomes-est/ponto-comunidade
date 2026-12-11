@@ -1,0 +1,24 @@
+CREATE DATABASE IF NOT EXISTS ponto;
+
+USE ponto;
+
+CREATE TABLE publicacoes (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ usuario_uid VARCHAR(128) NOT NULL,
+ nome_usuario VARCHAR(150) NOT NULL,
+ foto_usuario TEXT,
+ titulo VARCHAR(140) NOT NULL,
+ legenda TEXT,
+ imagem_url TEXT NOT NULL,
+ criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE comentarios (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ post_id INT NOT NULL,
+ usuario_uid VARCHAR(128) NOT NULL,
+ nome_usuario VARCHAR(150) NOT NULL,
+ foto_usuario TEXT,
+ texto VARCHAR(600) NOT NULL,
+ criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ FOREIGN KEY (post_id) REFERENCES publicacoes(id) ON DELETE CASCADE
+);
